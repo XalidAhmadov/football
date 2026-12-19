@@ -308,9 +308,9 @@
     "title": 5e-05
   },
   {
-    "team": "South Korea",
+    "team": "Czech Republic",
     "group": "A",
-    "elo": 1840,
+    "elo": 1720,
     "qualify": 0.0,
     "r16": 0.0,
     "qf": 0.0,
@@ -319,9 +319,9 @@
     "title": 0.0
   },
   {
-    "team": "Czech Republic",
+    "team": "South Korea",
     "group": "A",
-    "elo": 1720,
+    "elo": 1840,
     "qualify": 0.0,
     "r16": 0.0,
     "qf": 0.0,
@@ -385,17 +385,6 @@
     "title": 0.0
   },
   {
-    "team": "Tunisia",
-    "group": "F",
-    "elo": 1588,
-    "qualify": 0.0,
-    "r16": 0.0,
-    "qf": 0.0,
-    "sf": 0.0,
-    "final": 0.0,
-    "title": 0.0
-  },
-  {
     "team": "Sweden",
     "group": "F",
     "elo": 1851,
@@ -407,9 +396,9 @@
     "title": 0.0
   },
   {
-    "team": "New Zealand",
-    "group": "G",
-    "elo": 1693,
+    "team": "Tunisia",
+    "group": "F",
+    "elo": 1588,
     "qualify": 0.0,
     "r16": 0.0,
     "qf": 0.0,
@@ -429,13 +418,13 @@
     "title": 0.0
   },
   {
-    "team": "Cape Verde",
-    "group": "H",
-    "elo": 1623,
-    "qualify": 1.0,
-    "r16": 0.01895,
-    "qf": 0.004,
-    "sf": 0.00025,
+    "team": "New Zealand",
+    "group": "G",
+    "elo": 1693,
+    "qualify": 0.0,
+    "r16": 0.0,
+    "qf": 0.0,
+    "sf": 0.0,
     "final": 0.0,
     "title": 0.0
   },
@@ -462,6 +451,17 @@
     "title": 0.0
   },
   {
+    "team": "Cape Verde",
+    "group": "H",
+    "elo": 1623,
+    "qualify": 1.0,
+    "r16": 0.01895,
+    "qf": 0.004,
+    "sf": 0.00025,
+    "final": 0.0,
+    "title": 0.0
+  },
+  {
     "team": "Iraq",
     "group": "I",
     "elo": 1658,
@@ -484,17 +484,6 @@
     "title": 0.0
   },
   {
-    "team": "DR Congo",
-    "group": "K",
-    "elo": 1778,
-    "qualify": 1.0,
-    "r16": 0.05385,
-    "qf": 0.01635,
-    "sf": 0.0034,
-    "final": 0.00025,
-    "title": 0.0
-  },
-  {
     "team": "Uzbekistan",
     "group": "K",
     "elo": 1754,
@@ -506,14 +495,14 @@
     "title": 0.0
   },
   {
-    "team": "Panama",
-    "group": "L",
-    "elo": 1776,
-    "qualify": 0.0,
-    "r16": 0.0,
-    "qf": 0.0,
-    "sf": 0.0,
-    "final": 0.0,
+    "team": "DR Congo",
+    "group": "K",
+    "elo": 1778,
+    "qualify": 1.0,
+    "r16": 0.05385,
+    "qf": 0.01635,
+    "sf": 0.0034,
+    "final": 0.00025,
     "title": 0.0
   },
   {
@@ -524,6 +513,17 @@
     "r16": 0.06485,
     "qf": 0.0079,
     "sf": 0.00025,
+    "final": 0.0,
+    "title": 0.0
+  },
+  {
+    "team": "Panama",
+    "group": "L",
+    "elo": 1776,
+    "qualify": 0.0,
+    "r16": 0.0,
+    "qf": 0.0,
+    "sf": 0.0,
     "final": 0.0,
     "title": 0.0
   }
